@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chandru M S — Resume</title>
+<style>
+  @page { size: A4; margin: 13mm 15mm 13mm 15mm; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: Calibri, "Segoe UI", Carlito, Arial, sans-serif;
+    font-size: 10.6pt;
+    line-height: 1.3;
+    color: #1c1c1c;
+  }
+  h1, h2, h3, p, ul { margin: 0; padding: 0; }
+  h1 { font-size: 24pt; letter-spacing: 0.8pt; color: #1f2a44; line-height: 1.1; }
+  .title { margin-top: 2pt; font-size: 12.5pt; font-weight: bold; color: #34466e; }
+  .contact { margin-top: 5pt; font-size: 10.4pt; }
+  .contact a { color: inherit; text-decoration: none; }
+  .contact span + span::before { content: "•"; margin: 0 7pt; }
+
+  h2 {
+    margin-top: 12pt;
+    padding-bottom: 2.5pt;
+    border-bottom: 1.3pt solid #1f2a44;
+    font-size: 11pt;
+    letter-spacing: 0.9pt;
+    color: #1f2a44;
+    break-after: avoid;
+  }
+  section > *:nth-child(2) { margin-top: 6pt; }
+
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  .row em { font-size: 10.2pt; color: #34466e; white-space: nowrap; }
+  h3 { font-size: 10.8pt; color: #1f2a44; break-after: avoid; }
+  h3 .org { font-weight: normal; color: #34466e; }
+  h3 .org::before { content: "|"; margin: 0 6pt; color: #1c1c1c; }
+
+  ul { list-style: none; margin-top: 2pt; }
+  li { position: relative; padding-left: 16pt; margin-top: 1.6pt; }
+  li::before { content: "•"; position: absolute; left: 5pt; }
+
+  .project { margin-top: 7pt; break-inside: avoid; }
+  .project:first-of-type { margin-top: 6pt; }
+
+  .skills p { margin-top: 2pt; }
+  .edu { margin-top: 5pt; }
+  .edu:first-of-type { margin-top: 6pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>CHANDRU M S</h1>
+  <p class="title">Python &amp; AI Engineer</p>
+  <p class="contact"><span>+91 90432 47132</span><span>chandrusekar549@gmail.com</span><span>Chennai, India</span><span><a href="https://www.linkedin.com/in/chandru-ms-3b432735b/">linkedin.com/in/chandru-ms-3b432735b</a></span></p>
+</header>
+
+<section>
+  <h2>PROFILE</h2>
+  <p>
+    AI and Backend Developer with 1 year of experience building web applications, backend services, and AI-powered
+    solutions. Skilled in Python, Django, MySQL, and REST API development, with growing experience in Generative AI,
+    AI agents, and RAG-based applications. Comfortable integrating OpenAI APIs, building chatbot features, and
+    developing database-driven applications, with a strong foundation in object-oriented programming and core web
+    technologies (HTML, CSS, JavaScript). Also experienced in building desktop AI agent applications with Electron,
+    React, and TypeScript. Motivated to keep learning modern AI technologies and build scalable, user-focused products.
+  </p>
+</section>
+
+<section>
+  <h2>WORK EXPERIENCE</h2>
+  <div class="row">
+    <h3>Junior Software Developer <span class="org">Xmedia Solutions</span></h3>
+    <em>Jun 2025 – Present</em>
+  </div>
+  <ul>
+    <li>Developed backend web applications using Python, Django, and MySQL for business and data-driven solutions.</li>
+    <li>Built and integrated REST APIs for user management, data processing, and application communication.</li>
+    <li>Developed AI-powered features using OpenAI APIs, including chatbots, content generation, and automation tools.</li>
+    <li>Implemented basic Retrieval-Augmented Generation (RAG) concepts for document search and question-answering applications.</li>
+    <li>Designed and managed MySQL databases, including schema creation, queries, and performance optimization.</li>
+    <li>Created responsive user interfaces using HTML, CSS, and JavaScript to enhance user experience.</li>
+    <li>Used Git, GitHub, and Postman for version control, API testing, debugging, and collaborative development.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>PROJECTS</h2>
+
+  <div class="project">
+    <h3>CompanyBrain – AI Agent Desktop Application (Electron, React, TypeScript)</h3>
+    <ul>
+      <li>Contributed to a cross-platform AI agent desktop app (Windows/macOS/Linux) that runs Claude Code, MCP tool servers, and skills in a sandboxed environment with multi-model support (Claude, OpenAI, Gemini), working mainly on the marketing automation and project-management modules.</li>
+      <li>Built the social publishing module: one-click posting and scheduling to Facebook, Instagram, LinkedIn (profiles, pages, groups), and YouTube, using social APIs plus browser automation through a per-project Chrome profile.</li>
+      <li>Developed group-promotion automation: group eligibility checks, daily auto-join, posting limits and ban-risk handling, saved logins, and detection and recovery of expired sign-ins.</li>
+      <li>Implemented SEO dashboards inside projects: a Google Search Console performance tab, an Analytics tab with Google account connect, and a Backlinks tab that merges server crawl data with live web-search results.</li>
+      <li>Added GitLab merge request integration: MR lists in project pull/code views, merge request review inside the chat, and resumable cloning for large repositories.</li>
+      <li>Built a general Inbox and a per-project Inbox tab, and brand icons with a details dialog for connectors.</li>
+      <li>Wrote MCP servers and Electron IPC handlers in the main process with role-based access, and covered features with Vitest unit tests.</li>
+      <li>Worked in a multi-developer team with a GitLab branch-and-merge-request workflow, conventional commits, ESLint/Prettier, and dependency security fixes.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>SaaS E-Invoicing Platform (UAE – PEPPOL Integrated System)</h3>
+    <ul>
+      <li>Built a cloud-based SaaS e-invoicing platform for UAE compliance, integrated with the PEPPOL network via an Access Point Service Provider (ASP).</li>
+      <li>Integrated ERP systems such as Zoho, Odoo, and Tally for automated invoice synchronization.</li>
+      <li>Developed a credit-based billing system with dynamic credit deduction per invoice type.</li>
+      <li>Designed a multi-tenant architecture for enterprise clients with isolated data and billing structures.</li>
+      <li>Implemented Role-Based Access Control (RBAC) with dynamic role and permission management, and secure authentication using JWT and Two-Factor Authentication (2FA).</li>
+      <li>Built the backend using FastAPI and PostgreSQL, with Alembic for database migrations, managing the full invoice lifecycle from creation through compliance.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>AI Social Media Content Automation Platform (Meta Integration)</h3>
+    <ul>
+      <li>Built an AI-powered social media automation system integrated with Facebook and Instagram via Meta Developer APIs.</li>
+      <li>Developed an LLM-based content generation system for posts, captions, and marketing messages based on business input.</li>
+      <li>Implemented an AI image generation pipeline for creating marketing creatives from prompts and reference images.</li>
+      <li>Enabled automated posting to Facebook and Instagram, supporting both single-image and carousel formats.</li>
+      <li>Built the FastAPI backend for content generation, media processing, and publishing workflows, including automated hashtag generation.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>RBAC Portal – Role-Based Employee &amp; Student Management System</h3>
+    <ul>
+      <li>Developed a role-based web application with secure authentication and authorization for Admin and Sales users.</li>
+      <li>Implemented session-based login, access control, and dynamic dashboards using Django ORM and function-based views.</li>
+      <li>Designed responsive user interfaces using Django Templates, HTML, CSS, and Bootstrap.</li>
+      <li>Managed MySQL database operations, including CRUD functionality, data relationships, and administrative tasks through Django Admin.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>SKILLS</h2>
+  <p><strong>Languages:</strong> Python, JavaScript, TypeScript, SQL (MySQL)</p>
+  <p><strong>Backend &amp; Web:</strong> Django, FastAPI, REST API Fundamentals, Node.js, React, Electron, Tailwind CSS, HTML5, CSS3</p>
+  <p><strong>Database:</strong> MySQL, PostgreSQL, SQLite, DuckDB — schema design, queries, performance optimization</p>
+  <p><strong>Python Concepts:</strong> OOP, Exception Handling, File Handling, Iterators &amp; Generators, Decorators</p>
+  <p><strong>AI &amp; LLMs:</strong> Generative AI, AI Agents, Prompt Engineering, OpenAI API, Anthropic &amp; Gemini SDKs, Model Context Protocol (MCP), RAG Fundamentals</p>
+  <p><strong>Tools:</strong> Git, GitHub, GitLab, Postman, Vite, Vitest, VS Code</p>
+</section>
+
+<section>
+  <h2>EDUCATION</h2>
+  <div class="edu">
+    <div class="row"><h3>S S Govt Arts College, Tiruttani (Madras University)</h3><em>2021 – 2024</em></div>
+    <p>Bachelor of Computer Application — CGPA: 7.5 / 10</p>
+  </div>
+  <div class="edu">
+    <div class="row"><h3>Govt Boys HSS, Podhaturpettai</h3><em>2020 – 2021</em></div>
+    <p>Higher Secondary Certificate (HSC)</p>
+  </div>
+  <div class="edu">
+    <div class="row"><h3>Govt Boys HSS, Podhaturpettai</h3><em>2018 – 2019</em></div>
+    <p>Secondary School Leaving Certificate (SSLC)</p>
+  </div>
+</section>
+
+</body>
+</html>
